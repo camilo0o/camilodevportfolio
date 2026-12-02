@@ -1,6 +1,6 @@
 import { CONTACT } from "../data/portfolioData";
 
-export default function Hero() {
+export default function Hero({ onNavigate }) {
   return (
     <section
       id="inicio"
@@ -25,12 +25,13 @@ export default function Hero() {
       </p>
 
       <div className="mt-4 flex flex-wrap items-center justify-center gap-4">
-        <a
-          href="#proyectos"
+        <button
+          type="button"
+          onClick={() => onNavigate("proyectos")}
           className="rounded-xl bg-emerald-500 px-6 py-3 font-medium text-black transition hover:bg-emerald-400"
         >
           Ver proyectos
-        </a>
+        </button>
         <a
           href={CONTACT.cv}
           download

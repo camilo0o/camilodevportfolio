@@ -1,6 +1,5 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Navbar from "./components/Navbar.jsx";
 import Footer from "./components/Footer.jsx";
 
 const geistSans = Geist({
@@ -26,7 +25,6 @@ export default function RootLayout({ children }) {
         className={`${geistSans.variable} ${geistMono.variable} bg-black text-white flex flex-col min-h-screen overflow-x-hidden`}
       >
         <div className="code-background"></div>
-        <Navbar />
         {children}
         <Footer />
       </body>

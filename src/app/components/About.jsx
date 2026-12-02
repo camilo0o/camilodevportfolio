@@ -40,8 +40,7 @@ export default function About() {
           </div>
         </div>
 
-        {/* CV + contacto */}
-        <div className="lg:col-span-2 flex flex-col gap-6">
+        <div className="lg:col-span-2">
           <div className="rounded-2xl border border-white/10 bg-white/5 p-8 text-center">
             <p className="text-gray-300">
               ¿Buscás mi perfil completo con formación y experiencia
@@ -54,52 +53,6 @@ export default function About() {
             >
               Descargar CV (PDF)
             </a>
-          </div>
-
-          <div
-            id="contacto"
-            className="scroll-mt-20 rounded-2xl border border-white/10 bg-white/5 p-8"
-          >
-            <p className="font-mono text-sm text-emerald-400">{"// contacto"}</p>
-            <ul className="mt-4 space-y-3 text-sm text-gray-300">
-              <li>
-                <a
-                  href={`mailto:${CONTACT.email}`}
-                  className="transition hover:text-emerald-400"
-                >
-                  {CONTACT.email}
-                </a>
-              </li>
-              <li>
-                <a
-                  href={`tel:${CONTACT.phone.replace(/\s/g, "")}`}
-                  className="transition hover:text-emerald-400"
-                >
-                  {CONTACT.phone}
-                </a>
-              </li>
-              <li className="text-gray-400">{CONTACT.location}</li>
-              <li>
-                <a
-                  href={CONTACT.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="transition hover:text-emerald-400"
-                >
-                  github.com/camilo0o
-                </a>
-              </li>
-              <li>
-                <a
-                  href={CONTACT.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="transition hover:text-emerald-400"
-                >
-                  linkedin.com/in/camilo-fagundez
-                </a>
-              </li>
-            </ul>
           </div>
         </div>
       </div>

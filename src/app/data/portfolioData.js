@@ -375,5 +375,5 @@ export const CONTACT = {
   location: "Guichón, Paysandú, Uruguay",
   github: "https://github.com/camilo0o",
   linkedin: "https://www.linkedin.com/in/camilo-fagundez",
-  cv: "/CV-Ernesto_Camilo_Fagundez.pdf",
+  cv: "/CV__Ernesto_Camilo_Fagundez.pdf",
 };

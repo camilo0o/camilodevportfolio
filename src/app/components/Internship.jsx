@@ -11,7 +11,7 @@ export default function Internship() {
         Experiencia laboral
       </h2>
 
-      <div className="mt-10 rounded-2xl border border-amber-400/30 bg-gradient-to-br from-amber-400/[0.07] to-transparent p-8 md:p-10">
+      <div className="card-surface mt-10 p-8 md:p-10">
         <span className="rounded-full bg-amber-400/15 px-3 py-1 text-xs font-medium text-amber-300">
           Pasantía
         </span>

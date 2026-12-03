@@ -19,7 +19,7 @@ export default function Projects() {
         {PROJECTS.map((project) => (
           <article
             key={project.name}
-            className="flex flex-col rounded-2xl border border-white/10 bg-white/5 p-7 transition hover:border-emerald-400/40"
+            className="card-surface card-surface-interactive flex flex-col p-7"
           >
             <h3 className="text-xl font-semibold text-white">
               {project.name}

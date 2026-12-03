@@ -29,7 +29,7 @@ export default function TechStack() {
         {TECH_CATEGORIES.map((category) => (
           <div
             key={category.title}
-            className="rounded-2xl border border-white/10 bg-white/5 p-6"
+            className="card-surface card-surface-interactive p-6"
           >
             <h3 className="mb-4 text-lg font-semibold text-white">
               {category.title}

@@ -13,7 +13,7 @@ export default function About() {
 
       <div className="mt-10 grid gap-8 lg:grid-cols-5">
         {/* Bio + habilidades */}
-        <div className="lg:col-span-3 rounded-2xl border border-white/10 bg-white/5 p-8">
+        <div className="card-surface p-8 lg:col-span-3">
           <p className="text-gray-300 leading-relaxed">
             Soy estudiante avanzado de Tecnólogo en Informática en UTEC, con
             experiencia práctica en desarrollo full-stack, aplicaciones
@@ -41,7 +41,7 @@ export default function About() {
         </div>
 
         <div className="lg:col-span-2">
-          <div className="rounded-2xl border border-white/10 bg-white/5 p-8 text-center">
+          <div className="card-surface p-8 text-center">
             <p className="text-gray-300">
               ¿Buscás mi perfil completo con formación y experiencia
               detallada?

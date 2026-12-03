@@ -54,7 +54,7 @@ export default function ContactForm({ email }) {
   return (
     <form
       onSubmit={handleSubmit}
-      className="rounded-2xl border border-white/10 bg-white/5 p-7 lg:col-span-3"
+      className="card-surface p-7 lg:col-span-3"
     >
       <h2 className="text-xl font-semibold text-white">Enviame un mensaje</h2>
       <div className="mt-6 grid gap-5">

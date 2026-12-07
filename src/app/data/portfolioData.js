@@ -316,8 +316,19 @@ export const PROJECTS = [
       "TypeScript",
       "Tailwind CSS",
       "MongoDB",
+      "Mongoose",
+      "JWT",
+      "BCrypt",
       "Leaflet",
       "Zod",
+      "OpenStreetMap",
+      "Geolocation API",
+      "OSRM",
+      "Api del MTOP",
+      "iNaturalist API",
+      "Vitest",
+      "MSW",
+      "Playwright",
       "Vercel",
     ],
     repoUrl: "https://github.com/camilo0o/EcoDrive-Alert.git",
@@ -341,6 +352,7 @@ export const PROJECTS = [
       "Supertest",
       "Vitest",
       "MongoDB Memory Server",
+      "Vercel",
     ],
     backendUrl: "https://github.com/JuanSiecola/CyberSecuritySimulator.git",
     frontendUrl: "https://github.com/JuanSiecola/CyberSecuritySimulatorFrontend.git",
@@ -352,7 +364,7 @@ export const PROJECTS = [
     context: "Proyecto personal · Individual",
     description:
       "Sitio de presentación propio, construido para mostrar mis proyectos, tecnologías y experiencia de forma ordenada, con secciones navegables, descarga de CV y datos de contacto directo.",
-    tags: ["Next.js", "React", "Tailwind CSS"],
+    tags: ["Next.js", "React", "Tailwind CSS", "Vercel"],
   },
 ];
 
@@ -366,7 +378,7 @@ export const INTERNSHIP = {
     "Sincronización offline con respaldo en localStorage y persistencia del orden de datos mediante endpoints propios del backend.",
     "Desarrollo sobre la app móvil: generación de assets de íconos para iOS/Android y mejoras de experiencia de usuario en ambas plataformas.",
   ],
-  tags: ["Docker", "JavaScript", "REST APIs", "localStorage", "Ubuntu Server"],
+  tags: ["Docker", "JavaScript", "HTML", "CSS", "SpringBoot", "Java","REST APIs", "localStorage", "Ubuntu Server", "NGINX"],
 };
 
 export const CONTACT = {
